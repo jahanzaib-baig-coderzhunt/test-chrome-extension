@@ -1,0 +1,47 @@
+# Root-level ignores for the test-chrome-extension workspace
+
+# macOS
+.DS_Store
+
+# Node.js
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+ENV/
+env/
+
+# Python packaging
+pip-wheel-metadata/
+*.egg-info/
+
+# Environment files
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Build and tooling
+*.log
+*.sqlite3
+
+# Frontend generated output
+test-chrome-extension-fe/.next/
+test-chrome-extension-fe/out/
+test-chrome-extension-fe/build/
+
+# Backend generated output
+test-chrome-extension-be/__pycache__/
+
+# Ignore any stray git metadata under subfolders
+**/.git

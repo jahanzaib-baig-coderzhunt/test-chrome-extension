@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Test Chrome Extension (Next.js popup)",
+  "version": "0.1.0",
+  "description": "Popup that shows the Next.js UI and calls the local FastAPI backend",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Test Backend"
+  },
+  "host_permissions": [
+    "http://localhost:8000/*",
+    "http://localhost:3000/*"
+  ],
+  "permissions": [],
+  "content_security_policy": {
+    "extension_pages": "default-src 'self' http://localhost:3000; script-src 'self'; object-src 'self'; connect-src http://localhost:8000 http://localhost:3000; frame-src http://localhost:3000;"
+  }
+}

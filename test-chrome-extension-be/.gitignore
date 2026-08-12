@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+ENV/
+env/
+
+# Python packaging
+pip-wheel-metadata/
+*.egg-info/
+
+# Environment files
+.env
+.env.*
+
+# Editor settings
+.vscode/
+
+# Logs
+test.log
+*.log
+
+# OS files
+.DS_Store
